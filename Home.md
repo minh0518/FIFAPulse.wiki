@@ -22,7 +22,7 @@
 | 박정현 | 김민지 | 조민호 |
 | :-----:  | :-----: | :------: |
 | <img width="150" height="150" src="https://avatars.githubusercontent.com/u/44913775?v=4"> |<img width="150" height="150" src ="https://avatars.githubusercontent.com/u/46989954?v=4">|<img width="150" height="150" src="https://avatars.githubusercontent.com/u/78631876?v=4">|
-| [@jeong57281](https://github.com/jeong57281) |[@wisdomin121](https://github.com/wisdomin121)|[@minh0518](https://github.com/minh0518)|
+| [@junghyunbak](https://github.com/junghyunbak) |[@wisdomin121](https://github.com/wisdomin121)|[@minh0518](https://github.com/minh0518)|
 
 <br>
 <br>
