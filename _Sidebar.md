@@ -11,4 +11,4 @@
 - [Github 규칙](https://github.com/minh0518/FIFAPulse/wiki/Github-%EA%B7%9C%EC%B9%99)
 
 ## 🎙️ 공유
-- [기술공유]()
+- [기술공유](https://github.com/minh0518/FIFAPulse/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
